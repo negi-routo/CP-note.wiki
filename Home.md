@@ -1,1 +1,6 @@
-### 洗濯物のお手伝いは２日に一回 wiki
+`template <class T> T Factorial(T i)`
+`{`
+    `if (i > 1) return i * Factorial(i - 1);`
+    `else`
+        `return 1;`
+`}`
